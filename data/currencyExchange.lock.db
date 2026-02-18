@@ -1,0 +1,6 @@
+#FileLock
+#Wed Feb 18 14:43:05 CET 2026
+server=192.168.1.15\:49500
+hostName=mac.home
+method=file
+id=19c70fd70161b7f7657b7427726041e6d200c5875db
